@@ -2,7 +2,7 @@
 <Maintainer>
   <Icon>https://raw.githubusercontent.com/techystreamer/unraid-ca-templates/main/icon.svg</Icon>
   <Profile>
-    Unraid plugins and quality-of-life tools by techystreamer, including FolderView Pro — a modernized, high-performance Docker and VM folder manager for Unraid 7.x.
+    Unraid 7.x plugins and quality-of-life tools by techystreamer, including FolderView Pro (modernized Docker and VM folder manager) and AMD GPU Pro (circular-gauge Radeon telemetry, Docker/Plex passthrough helper, and power/fan tuning).
   </Profile>
   <WebPage>https://github.com/techystreamer</WebPage>
 </Maintainer>
